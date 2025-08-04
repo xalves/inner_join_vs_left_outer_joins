@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.example.joins.JoinComparisonTest
+-------------------------------------------------------------------------------
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.35 s - in com.example.joins.JoinComparisonTest
